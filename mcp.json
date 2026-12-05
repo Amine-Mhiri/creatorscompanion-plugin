@@ -3,17 +3,7 @@
   "mcpServers": {
     "creatorscompanion": {
       "type": "streamable-http",
-      "url": "https://www.creatorscompanion.app/mcp",
-      "extensions": {
-        "com.openai": {
-          "auth": {
-            "type": "oauth",
-            "client": {
-              "mode": "dcr"
-            }
-          }
-        }
-      }
+      "url": "https://www.creatorscompanion.app/mcp"
     }
   }
 }

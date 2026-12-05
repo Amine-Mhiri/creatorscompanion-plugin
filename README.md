@@ -11,6 +11,12 @@ first, ask before spending credits, and save what you like to your library.
 You need a CreatorsCompanion account. Sign up at https://www.creatorscompanion.app. Setup help for
 every app is at https://www.creatorscompanion.app/connect.
 
+## How drafts are written
+
+CreatorsCompanion sends your request to AI models that write the drafts, today OpenAI's GPT models
+and Anthropic's Claude models, run by those companies. Google's Gemini reads videos and articles you
+share.
+
 One repository, several formats:
 
 | File | Used by |

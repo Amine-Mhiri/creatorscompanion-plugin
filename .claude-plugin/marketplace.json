@@ -10,7 +10,7 @@
     {
       "name": "creatorscompanion",
       "source": "./",
-      "description": "Write social posts, scripts and newsletters in your own voice with your CreatorsCompanion account.",
+      "description": "Write social posts, scripts and newsletters in your own voice with your CreatorsCompanion account. Drafts are written by AI models run by OpenAI (GPT) and Anthropic (Claude).",
       "category": "productivity",
       "tags": [
         "content",
