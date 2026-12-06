@@ -1,7 +1,5 @@
 # CreatorsCompanion for Claude, ChatGPT, Codex, Cursor and Gemini
 
-![CreatorsCompanion](assets/cc-icon-256.png)
-
 CreatorsCompanion writes social content in your own voice: Reels and TikTok scripts, LinkedIn posts,
 X posts and threads, email newsletters, YouTube scripts and Instagram carousels. This repository
 connects your CreatorsCompanion account to your AI app through the CreatorsCompanion MCP server, and
