@@ -1,6 +1,6 @@
 ---
 name: setup
-description: Set up the user's CreatorsCompanion account from the chat in about a minute, so drafts sound like them. Checks what is already set up, asks at most 3 questions in one message (niche and who they help, content language, a few of their own posts), saves the profile and voice examples, then offers a first draft. Use right after install, when the user says get started or set me up, or when drafts come back with a tip about a thin profile. Setup itself is free; it never spends credits without a yes.
+description: Set up the user's CreatorsCompanion account from the chat in about a minute, so drafts sound like them. Checks what is already set up, asks at most 3 questions in one message (niche and who they help, content language, a few of their own posts), saves the profile and voice examples, then offers a first draft. Use when the user has just added the plugin, says get started or set me up, or when drafts come back with a tip about a thin profile. Setup itself is free; it never spends credits without a yes.
 ---
 
 # Set up CreatorsCompanion
@@ -27,10 +27,8 @@ Ask in a single message, and only for what `get_started` says is missing. At mos
 2. **Content language:** "Which language do you post in?" Skip it when the profile already has one
    or the user is clearly writing in it; then confirm it in one line instead of asking.
 3. **Their own posts:** "Paste 1 to 3 posts or scripts you wrote, the ones that sound most like you."
-<!-- full-server -->
    Or offer the shortcut: "Or give me your Instagram, TikTok, YouTube, LinkedIn or X handle and I
    can pull your recent posts."
-<!-- /full-server -->
 
 Do not ask for anything else, such as their name or audience, unless the user offers it; ask nothing that
 `get_started` already answered. If the user answers only part, save that part and continue.
@@ -46,15 +44,13 @@ Do not ask for anything else, such as their name or audience, unless the user of
    and the posts as `examples`, best first, one post per item. Calls to action they use go in `ctas`.
    If `get_started` showed that the user already saved their own examples for that format, say these
    will replace example 1 onward and ask first. Posts for different formats need one call per format.
-<!-- full-server -->
 3. **Voice from a handle:** call `list_my_posts` with the `platform` (`instagram`, `tiktok`,
    `youtube`, `linkedin` or `x`) and the `handle`; it is free. Show the posts briefly and let the user
    pick up to 5. Then tell the user, before anything runs: "Importing them costs 100 credits and
    replaces the voice examples saved for that format (example 1 onward)." Only after a yes, call
-   `import_voice_from_posts` with the same `platform` and `handle` and `posts` as a list of `url` and
-   `text` items copied from `list_my_posts`, best first. If the user says no, offer to paste the posts
-   instead, which is free.
-<!-- /full-server -->
+   `import_voice_from_posts` with the same `platform` and `handle`, and `posts` as the items the user
+   picked, copied as `list_my_posts` returned them, best first. If the user says no, offer to paste the
+   posts instead, which is free.
 
 Then confirm in two or three lines what was saved: the profile fields, and how many voice examples for
 which format.
@@ -62,7 +58,7 @@ which format.
 ## 4. Offer a first draft
 
 Offer one concrete first draft from their niche, for example: "Want me to write your first Reel? Give
-me a topic, or I can use: <one idea from their niche>." When they pick a topic, follow the
+me a topic, or I can use: (one idea from their niche)." When they pick a topic, follow the
 write-in-my-voice skill: check the cost with `estimate_cost`, tell them, and call `generate_content`
 only after they say yes.
 

@@ -3,7 +3,6 @@
   "description": "The CreatorsCompanion plugin: social content in your own voice, inside Claude.",
   "owner": {
     "name": "CreatorsCompanion",
-    "email": "support@creatorscompanion.app",
     "url": "https://www.creatorscompanion.app"
   },
   "plugins": [
